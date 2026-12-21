@@ -52,9 +52,3 @@ Known issues / next steps
 - A few handlers still need full wiring/testing after control type changes (some were already updated). Manual verification recommended: load `orders.csv` and exercise each operation.
 - Option: convert select inputs to searchable enhanced dropdowns for better UX on large schemas.
 
-If you want, I can:
-- Add a `requirements.txt` file and a short test page that auto-loads `orders.csv`.
-- Convert selects to searchable/select2-like dropdowns (pure JS option available).
-
----
-Created README with `data_generation.py` details. Let me know which follow-up you'd like next.
